@@ -83,6 +83,26 @@ http://localhost:8000
 ## 🤝 Contribuição
 Fique à vontade para sugerir melhorias ou reportar bugs abrindo uma issue ou enviando um pull request!
 
-Autores: Guilherme Medeiros da Silva , Carlos Daniel , Gabriel de Oliveira Silva ,Pâmella Maria , Pedro Henrique de Lucema
+## Histórico de Colaboradores
+
+### Autores:
+- Carlos Daniel
+- Gabriel de Oliveira Silva
+- Guilherme Medeiros da Silva
+- Pâmella Maria
+- Pedro Henrique de Lucema
+
+### Equipe 2025.2
+- André Itiel
+- Antonio Angelo
+- Carlos Eduardo
+- Erick Pereira
+- Fábio Ariel
+- Guilherme Paulino
+- Kauã Santos
+- Lael Lacerda
+- Paulo Henrique
+- Rafael Fernandes
+- Samuel Victor
 
 Projeto desenvolvido para o Curso de Análise e Desenvolvimento de Sistemas da Unifip.
